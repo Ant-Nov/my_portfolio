@@ -10,6 +10,16 @@ A full-stack e-commerce application built with **Next.js App Router** featuring 
 
 ---
 
+🛒 Express.js Store
+
+A full-stack e-commerce application built with Express 5 and server-side rendered EJS templates, featuring authentication, product management with image uploads, shopping cart, order history with PDF invoices, and Stripe payments.
+
+Key technologies: Node.js 24, Express 5, EJS, MongoDB, Mongoose, express-session, Argon2, Stripe, PDFKit, Multer, Helmet, csrf-sync, express-validator, Resend.
+
+Links: [🌐 Live Demo](https://express-js-store.onrender.com/) • [💻 Source Code](https://github.com/Ant-Nov/express-js_store)
+
+---
+
 ## 🛍️ Comfy Store
 
 A React single-page e-commerce application that allows users to browse products, search and filter the catalog, manage a shopping cart, authenticate, and place orders using the public Strapi Store API.
