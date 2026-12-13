@@ -4,6 +4,8 @@
 
 Full-stack social feed app. Users can sign up and log in, browse a paginated feed, and create, edit and delete posts with image upload. The frontend comes from a video course, and I updated it from REST to GraphQL: I added Apollo Client and connected it to my own Express.js backend (Apollo Server, MongoDB, JWT auth).
 
+> **Note:** The backend is deployed on Render's free plan, so the API can take some time to respond on the first request while the server wakes up.
+
 **Key technologies:** React, React Router, Apollo Client, GraphQL, Vite, Express.js, Apollo Server, MongoDB, JWT
 
 **Links:** [🌐 Live Demo](https://react-feeds.vercel.app/) • [💻 Frontend Source](https://github.com/Ant-Nov/react_feeds) • [💻 Backend Source](https://github.com/Ant-Nov/exrpess-js_feeds)
