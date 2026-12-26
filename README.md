@@ -1,6 +1,6 @@
 # Projects
 
-## 📰 React Feeds
+## 📰 Express.js + React Feeds App
 
 Full-stack social feed app. Users can sign up and log in, browse a paginated feed, and create, edit and delete posts with image upload. The frontend comes from a video course, and I updated it from REST to GraphQL: I added Apollo Client and connected it to my own Express.js backend (Apollo Server, MongoDB, JWT auth).
 
